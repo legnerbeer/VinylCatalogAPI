@@ -1,0 +1,52 @@
+# --- Python Specifics ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual Environments ---
+# It's better to recreate these than to track them
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- PyCharm / JetBrains Specifics ---
+# We ignore the whole folder but "un-ignore" specific settings 
+# if you want to share run configurations with a team.
+.idea/
+!.idea/vcs.xml
+!.idea/inspectionProfiles/
+
+# --- macOS Specifics ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# --- Environment Variables (Security!) ---
+.env
+.venv
+*.env
+.auth
