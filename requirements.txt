@@ -1,15 +1,6 @@
-# Web Framework
-fastapi
-uvicorn[standard]
-requests
-
-# Environment & Config
-python-dotenv
-pydantic[email]
-
-# Security & Auth
+flask
+flask-mail
 bcrypt
 PyJWT
-
-# Database (SQLite is built-in, but this helps with migrations if you grow)
-# No extra package needed for sqlite3
+python-dotenv
+flask-mysqldb
